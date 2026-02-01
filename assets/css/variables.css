@@ -1,0 +1,27 @@
+:root {
+    /* Colors */
+    --primary-color: #0f172a; /* Deep Navy */
+    --secondary-color: #ca8a04; /* Muted Gold */
+    --accent-color: #f8fafc; /* Light Gray Background */
+    --text-dark: #1e293b; /* Charcoal */
+    --text-light: #ffffff; /* White */
+    --success-color: #16a34a;
+    --error-color: #dc2626;
+
+    /* Typography */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 8rem;
+
+    /* Interface */
+    --border-radius: 8px;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --transition: all 0.3s ease;
+}
